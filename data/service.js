@@ -31,7 +31,7 @@ const PC = [
 ];
 
 const REVIEWS = [
-  ["The 2027 ACM Conference on Fairness, Accountability, and Transparency (FAccT)"]
+  ["The 2027 ACM Conference on Fairness, Accountability, and Transparency (FAccT)"],
   ["The 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026) "],
   ["AAAI2027: Association for the Advancement of Artificial Intelligence"],
   ["IEEE Transactions on Pattern Analysis and Machine Intelligence"],
