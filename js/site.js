@@ -130,7 +130,8 @@ const SECTION_DEFS = {
         (!needle || (p.title+" "+p.authors+" "+p.venue).toLowerCase().includes(needle)));
       if (!list.length){ $("pubList").innerHTML = `<li class="empty" style="display:block">${q ? `No publications match “${esc(q)}”.` : "No publications in this combination."} Try a different word, topic or tab.</li>`; return; }
       $("pubList").innerHTML = list.map(p => {
-        const badges = (p.award?`<span class="badge award">${p.award}</span>`:"") + (p.status?`<span class="badge status">${p.status}</span>`:"");
+        const badges = (p.award?`<span class="badge award">${p.award}</span>`:"") + (p.status?`<span class="badge status">${p.status}</span>`:"")
+          + (p.supervised?`<span class="badge supervised" title="Work led by a student or junior researcher I supervised">Supervised</span>`:"");
         return `<li class="pub"><div class="when">${p.year || ""}</div><div class="what">
           <div class="title">${p.title}${badges}</div>
           <div class="authors">${boldMe(p.authors)}</div>
