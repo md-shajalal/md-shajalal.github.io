@@ -273,3 +273,10 @@ h2::after{content:"";position:absolute;left:0;bottom:-1px;width:56px;height:3px;
 
 /* 14. "Supervised" badge on publications led by my students */
 .badge.supervised{background:var(--sup-soft);color:var(--sup)}
+
+/* 15. "Supervised work" filter button in Publications */
+.supbtn{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:7px 13px;border-radius:4px;font-size:15px;white-space:nowrap}
+.supbtn .n{opacity:.7;margin-left:4px;font-variant-numeric:tabular-nums}
+.supbtn:hover{border-color:var(--sup)}
+.supbtn[aria-pressed="true"]{background:var(--sup);border-color:var(--sup);color:var(--bg)}
+.supbtn[hidden]{display:none}
