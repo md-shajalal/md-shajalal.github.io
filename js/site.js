@@ -85,6 +85,7 @@ const SECTION_DEFS = {
         <div class="tabs" role="group" aria-label="Filter publications by type" id="pubTabs"></div>
         <label class="sr" for="pubTopic">Filter by research topic</label>
         <select class="topic" id="pubTopic"></select>
+        <button class="supbtn" id="pubSup" aria-pressed="false" hidden>Supervised work <span class="n"></span></button>
         <label class="sr" for="pubSearch">Search publications</label>
         <input class="search" id="pubSearch" type="search" placeholder="Search titles, authors or venues">
       </div>
@@ -110,7 +111,8 @@ const SECTION_DEFS = {
     let current = hasSel ? "selected" : "all", q = "", topic = "all";
     const inTab = (p, t) => t === "all" || (t === "selected" ? !!p.selected : p.type === t);
     const TOPICS = get("TOPICS", {});
-    const inTopic = p => topic === "all" || (p.topics || []).includes(topic);
+    let supOnly = false;
+    const inTopic = p => (topic === "all" || (p.topics || []).includes(topic)) && (!supOnly || !!p.supervised);
     const count = t => PUBS.filter(p => inTopic(p) && inTab(p, t)).length;
     const drawTabs = () => {
       $("pubTabs").innerHTML = types.map(([k,l]) =>
@@ -127,7 +129,7 @@ const SECTION_DEFS = {
     const render = () => {
       const needle = q.trim().toLowerCase();
       const list = PUBS.filter(p => inTopic(p) && inTab(p, current) &&
-        (!needle || (p.title+" "+p.authors+" "+p.venue).toLowerCase().includes(needle)));
+        (!needle || (p.title+" "+p.authors+" "+p.venue+(p.supervised?" supervised":"")).toLowerCase().includes(needle)));
       if (!list.length){ $("pubList").innerHTML = `<li class="empty" style="display:block">${q ? `No publications match “${esc(q)}”.` : "No publications in this combination."} Try a different word, topic or tab.</li>`; return; }
       $("pubList").innerHTML = list.map(p => {
         const badges = (p.award?`<span class="badge award">${p.award}</span>`:"") + (p.status?`<span class="badge status">${p.status}</span>`:"")
@@ -146,6 +148,19 @@ const SECTION_DEFS = {
       render();
     });
     $("pubTopic").addEventListener("change", e => { topic = e.target.value; drawTabs(); render(); });
+    // "Supervised work" toggle: papers led by students or junior researchers I supervised
+    const supBtn = $("pubSup"), nSup = PUBS.filter(p => p.supervised).length;
+    if (nSup){
+      supBtn.hidden = false;
+      supBtn.querySelector(".n").textContent = nSup;
+      supBtn.addEventListener("click", () => {
+        supOnly = !supOnly;
+        supBtn.setAttribute("aria-pressed", String(supOnly));
+        // Supervised papers are spread across all types, so leave "Selected" when filtering
+        if (supOnly && current === "selected") current = "all";
+        drawTabs(); render();
+      });
+    }
     $("pubSearch").addEventListener("input", e => {
       q = e.target.value;
       // Searching from "Selected" looks through all publications
@@ -160,6 +175,7 @@ const SECTION_DEFS = {
     $("pubList").after(more);
     $("pubTabs").addEventListener("click", syncMore);
     $("pubTopic").addEventListener("change", syncMore);
+    $("pubSup").addEventListener("click", syncMore);
     $("pubSearch").addEventListener("input", syncMore);
     syncMore();
   }},
