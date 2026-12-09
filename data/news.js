@@ -11,6 +11,13 @@
    ========================================================= */
 
 const NEWS = [
+  { date:"Dec 2026", text:"Four of our paper proposals were accepted at the 29th International Conference on Human-Computer Interaction (<a href=\"https://2027.hci.international/\">HCI International 2027</a>), which will take place in Berlin, Germany, in July 2027." },
+
+  { date:"Dec 2026", text:"Our research in the <a href=\"https://antiscam-project.de/\">AntiScam</a> project on detecting AI-generated voices in scam calls was featured by WDR, both on television in <em>Lokalzeit Südwestfalen</em> and online. More in <a href=\"#media\">Media coverage</a>.",
+    links:[
+      {label:"WDR TV (from 3:00)", url:"https://www.ardmediathek.de/video/lokalzeit-suedwestfalen/wdr-lokalzeit-suedwestfalen-oder-07-12-2026/wdr-siegen/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYmNiNzc0MGUtYjk0My00MWE1LWEwNDMtMGIxNDU3ZDYzMmRm"},
+      {label:"WDR online", url:"https://www1.wdr.de/nrw/sauerland-siegerland/kreis-siegen-wittgenstein/ki-betrug-antiscam-schockanrufe-uni-100.html"}
+    ] },
   { date:"Sep 2026", text:"Our paper <em>Concept-Level Shapley Explanations: Construction, Exact Attribution, and Cross-Model Replication</em> was accepted at <a href=\"https://www.acml-conf.org/2026/\">ACML 2026</a> in Melbourne, Australia." },
 
   { date:"Aug 2026", text:"Our paper <em>TRACE: Human-Centered Explanations for Audio Deepfake Detection via Perceptual Voice Traits</em> was accepted at Explains 2026, the International Conference on Explainable AI for Neural and Symbolic Methods, in Angers, France." },
