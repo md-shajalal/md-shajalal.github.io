@@ -11,7 +11,7 @@
    ========================================================= */
 
 const NEWS = [
-  { date:"Dec 2026", text:"Four of our paper proposals were accepted at the 29th International Conference on Human-Computer Interaction (<a href=\"https://2027.hci.international/\">HCI International 2027</a>), which will take place in Berlin, Germany, in July 2027." },
+  { date:"Dec 2026", text:"Four of our paper has been accepted at the 29th International Conference on Human-Computer Interaction (<a href=\"https://2027.hci.international/\">HCI International 2027</a>), which will take place in Berlin, Germany, in July 2027." },
 
   { date:"Dec 2026", text:"Our research in the <a href=\"https://antiscam-project.de/\">AntiScam</a> project on detecting AI-generated voices in scam calls was featured by WDR, both on television in <em>Lokalzeit Südwestfalen</em> and online. More in <a href=\"#media\">Media coverage</a>.",
     links:[
