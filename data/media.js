@@ -16,8 +16,8 @@
 const MEDIA_AUTO_PREVIEW = true;
 
 const MEDIA = [
-  { date:"Dec 2026",
-    short:"WDR", sub:"Lokalzeit Südwestfalen", tv:true, image:"images/media/wdr-lokalzeit.png", credit:"Logo: WDR",
+   { date:"Dec 2026",
+    short:"WDR", sub:"Lokalzeit Südwestfalen", tv:true, image:"", credit:"",
     outlet:"WDR (Westdeutscher Rundfunk) · TV and online",
     title:"KI gegen KI: Uni Siegen sagt Schockanrufen mit Hilfe von künstlicher Intelligenz den Kampf an",
     summary:"Germany’s largest regional public broadcaster covered the AntiScam project’s defence against AI-voice scam calls, both online and on television in WDR Lokalzeit Südwestfalen on 7 December 2026, where my research is featured from minute 3. The report explains how our detector, trained on many thousands of real and synthetic speech samples, picks up cues that often separate AI voices from human ones, such as monotony, emotional tone, breathing and pauses. It also describes the goal: an app that recognises AI calls on a phone and warns the user, alongside helping people learn to spot artificial voices by ear.",
