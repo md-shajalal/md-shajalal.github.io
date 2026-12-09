@@ -280,3 +280,28 @@ h2::after{content:"";position:absolute;left:0;bottom:-1px;width:56px;height:3px;
 .supbtn:hover{border-color:var(--sup)}
 .supbtn[aria-pressed="true"]{background:var(--sup);border-color:var(--sup);color:var(--bg)}
 .supbtn[hidden]{display:none}
+
+/* 16. Media coverage */
+.media .outlet{font-size:13px;font-weight:600;color:var(--muted);text-transform:none;margin-bottom:2px}
+.media .mtitle{font-weight:600;font-size:17px;line-height:1.4}
+.media .mtitle a{color:var(--ink)}
+.media .mtitle a:hover{color:var(--accent)}
+.media .msum{color:var(--muted);font-size:15.5px;margin-top:4px !important}
+.media .inline-links{margin:8px 0 0;flex-wrap:wrap}
+@media (min-width:600px){.media .msum{text-align:justify;hyphens:auto;-webkit-hyphens:auto}}
+
+/* 17. Media coverage photos (thumbnails) */
+.media .mgrid{display:grid;grid-template-columns:168px minmax(0,1fr);gap:20px;align-items:start}
+.media .thumb{margin:0}
+.media .thumb a{display:block;position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:var(--accent-soft);border:1px solid var(--line)}
+.media .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .25s}
+.media .thumb a:hover img{transform:scale(1.03)}
+.media .thumb .tile{position:absolute;inset:0;display:none;place-items:center;font-family:var(--serif);font-weight:600;font-size:22px;color:var(--accent);text-align:center;padding:8px;line-height:1.1}
+.media .thumb.noimg .tile{display:grid}
+.media .thumb figcaption{font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.3}
+@media (max-width:600px){
+  .media .mgrid{grid-template-columns:1fr;gap:10px}
+  .media .thumb{max-width:360px}
+}
+@media (prefers-reduced-motion:reduce){.media .thumb img{transition:none}}
+.media .thumb.noimg figcaption{display:none}
