@@ -42,8 +42,7 @@ const MEDIA = [
     summary:"A feature on the AntiScam project, quoting me as project lead. It describes how scammers use cloned voices of relatives, banks or authorities, and one of our early findings: people often rely on their gut feeling to tell a human from an AI voice, and are often wrong. It also presents our explainable detection model, trained on thousands of human and AI-generated recordings, which looks for cues people rarely notice, such as missing breathing sounds or unnatural uniformity. The release was distributed nationally through the science news service idw.",
     links:[
       {label:"English", url:"https://www.uni-siegen.de/en/news/artificial-voices-real-threat"},
-      {label:"German (idw)", url:"https://nachrichten.idw-online.de/2026/06/24/kuenstliche-stimmen-echte-gefahr"},
-      {label:"openPR", url:"https://www.openpr.de/news/1315942/Kuenstliche-Stimmen-echte-Gefahr-idw.html"}
+      {label:"German (idw)", url:"https://nachrichten.idw-online.de/2026/06/24/kuenstliche-stimmen-echte-gefahr"}
     ] },
 
   { date:"May 2026",
