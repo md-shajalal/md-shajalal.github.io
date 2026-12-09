@@ -16,14 +16,22 @@
 const MEDIA_AUTO_PREVIEW = true;
 
 const MEDIA = [
-   { date:"Dec 2026",
+    { date:"Dec 2026",
     short:"WDR", sub:"Lokalzeit Südwestfalen", tv:true, image:"", credit:"",
-    outlet:"WDR (Westdeutscher Rundfunk) · TV and online",
-    title:"KI gegen KI: Uni Siegen sagt Schockanrufen mit Hilfe von künstlicher Intelligenz den Kampf an",
-    summary:"Germany’s largest regional public broadcaster covered the AntiScam project’s defence against AI-voice scam calls, both online and on television in WDR Lokalzeit Südwestfalen on 7 December 2026, where my research is featured from minute 3. The report explains how our detector, trained on many thousands of real and synthetic speech samples, picks up cues that often separate AI voices from human ones, such as monotony, emotional tone, breathing and pauses. It also describes the goal: an app that recognises AI calls on a phone and warns the user, alongside helping people learn to spot artificial voices by ear.",
+    outlet:"WDR Fernsehen · Lokalzeit Südwestfalen (TV)",
+    title:"TV report on the AntiScam project in WDR Lokalzeit Südwestfalen",
+    summary:"WDR’s regional evening news programme for Südwestfalen broadcast a TV report on our work against AI-voice scam calls on 7 December 2026; my research is featured from minute 3. The report shows how the AntiScam project develops an explainable detector that tells real from AI-generated voices, and how it aims to warn people before they fall for a fake call.",
     links:[
-      {label:"WDR online (German)", url:"https://www1.wdr.de/nrw/sauerland-siegerland/kreis-siegen-wittgenstein/ki-betrug-antiscam-schockanrufe-uni-100.html"},
-      {label:"WDR TV, Lokalzeit (from 3:00)", url:"https://www.ardmediathek.de/video/lokalzeit-suedwestfalen/wdr-lokalzeit-suedwestfalen-oder-07-12-2026/wdr-siegen/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYmNiNzc0MGUtYjk0My00MWE1LWEwNDMtMGIxNDU3ZDYzMmRm"}
+      {label:"Watch in ARD Mediathek (from 3:00)", url:"https://www.ardmediathek.de/video/lokalzeit-suedwestfalen/wdr-lokalzeit-suedwestfalen-oder-07-12-2026/wdr-siegen/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYmNiNzc0MGUtYjk0My00MWE1LWEwNDMtMGIxNDU3ZDYzMmRm"}
+    ] },
+
+  { date:"Dec 2026",
+    short:"WDR", sub:"wdr.de", image:"", credit:"",
+    outlet:"WDR (Westdeutscher Rundfunk) · online news",
+    title:"KI gegen KI: Uni Siegen sagt Schockanrufen mit Hilfe von künstlicher Intelligenz den Kampf an",
+    summary:"Germany’s largest regional public broadcaster reported online on the AntiScam project’s defence against AI-voice scam calls. The article explains how our detector, trained on many thousands of real and synthetic speech samples, picks up cues that often separate AI voices from human ones, such as monotony, emotional tone, breathing and pauses. It also describes the goal: an app that recognises AI calls on a phone and warns the user, alongside helping people learn to spot artificial voices by ear.",
+    links:[
+      {label:"Read on wdr.de (German)", url:"https://www1.wdr.de/nrw/sauerland-siegerland/kreis-siegen-wittgenstein/ki-betrug-antiscam-schockanrufe-uni-100.html"}
     ] },
 
   { date:"Sep 2026",
