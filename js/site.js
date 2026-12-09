@@ -76,6 +76,26 @@ const SECTION_DEFS = {
       $("newsList").after(b);
     }
   }},
+  media: { menu:"Media", render(){
+    const M = get("MEDIA", []); if (!M.length) return null;
+    return `<h2>Media coverage</h2><p class="intro">Press and news reports about my research and awards.</p>
+      <ul class="dated media">${M.map(m => {
+        const href = m.links && m.links[0] ? m.links[0].url : "";
+        const auto = !m.image && href && get("MEDIA_AUTO_PREVIEW", false);
+        const src = m.image || (auto ? `https://api.microlink.io/?url=${encodeURIComponent(href)}&embed=image.url` : "");
+        const pic = src
+          ? `<img src="${src}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('noimg');this.remove()">`
+          : "";
+        const tile = `<span class="tile">${m.short || (m.outlet || "").split(/[·(]/)[0].trim()}</span>`;
+        const credit = m.credit || (auto ? `Image: ${m.short || m.outlet}` : "");
+        const thumb = `<figure class="thumb${src ? "" : " noimg"}">${href ? `<a href="${href}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">` : ""}${pic}${tile}${href ? "</a>" : ""}${src && credit ? `<figcaption>${credit}</figcaption>` : ""}</figure>`;
+        return `<li><div class="when">${m.date}</div><div class="what mgrid">${thumb}<div class="mtext">
+        <div class="outlet">${m.outlet}</div>
+        <p class="mtitle">${m.links && m.links[0] ? link(m.links[0].url, m.title) : m.title}</p>
+        <p class="msum">${m.summary}</p>
+        ${m.links && m.links.length ? `<span class="inline-links">${m.links.map(l => link(l.url, l.label)).join("")}</span>` : ""}
+      </div></div></li>`; }).join("")}</ul>`;
+  }},
   publications: { menu:"Publications", render(){
     if (!has("PUBS")) return null;
     const pl = PROFILE_LINKS.filter(([,k]) => k !== "cv" && k !== "linkedin" && k !== "github").map(([,k,l]) => link(P[k], l));
@@ -241,6 +261,11 @@ const SECTION_DEFS = {
 };
 
 const order = get("SECTIONS", Object.keys(SECTION_DEFS)).filter(k => SECTION_DEFS[k]);
+// Older profile.js files don't list "media": show it right after Service.
+if (!order.includes("media")){
+  const at = order.indexOf("service");
+  order.splice(at >= 0 ? at + 1 : order.length, 0, "media");
+}
 // Older profile.js files don't list "education": show it right after Experience.
 if (!order.includes("education")){
   const at = order.indexOf("experience");
