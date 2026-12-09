@@ -62,7 +62,7 @@ const MEDIA = [
     short:"Uni Siegen", image:"https://www.uni-siegen.de/files/default/styles/col_xs_12/public/media/image/2025-12/1_uni_stipendien_und_foerderpreis-.jpg?itok=TeSt5WiL", credit:"Photo: University of Siegen",
     outlet:"University of Siegen",
     title:"University of Siegen celebrates Young Talent Day 2025",
-    summary:"A report on the university’s annual awards ceremony, which names me among the prize winners: the IHK Siegen Prize for my dissertation, Towards Human-Centered Actionable Explainable AI-enabled Systems, with Prof. Dr. Gunnar Stevens as reviewer and Walter Viegener of IHK Siegen giving the laudation.",
+    summary:"A report on the university’s annual awards ceremony, which names me among the prize winners: the IHK Siegen Prize for my dissertation, Towards Human-Centered Actionable Explainable AI-enabled Systems, by Walter Viegener of IHK Siegen giving the laudation.",
     links:[
       {label:"English", url:"https://www.uni-siegen.de/en/news/university-of-siegen-celebrates-young-talent-day-2025"}
     ] }
