@@ -17,7 +17,6 @@ const MEDIA_AUTO_PREVIEW = true;
 
 const MEDIA = [
   { date:"Dec 2026",
-    short:"WDR", image:"", credit:"",
     short:"WDR", sub:"Lokalzeit Südwestfalen", tv:true, image:"images/media/wdr-lokalzeit.png", credit:"Logo: WDR",
     outlet:"WDR (Westdeutscher Rundfunk) · TV and online",
     title:"KI gegen KI: Uni Siegen sagt Schockanrufen mit Hilfe von künstlicher Intelligenz den Kampf an",
